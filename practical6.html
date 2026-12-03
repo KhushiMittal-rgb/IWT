@@ -2,21 +2,24 @@
 Create an HTML5 form using text fields, password fields, radio buttons,
 checkboxes, dropdown lists, text areas, and buttons.//
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>College Student Registration</title>
+    <title>Student Registration Form</title>
 </head>
 <body>
 
     <header>
         <h1>College Student Registration Portal</h1>
-        <p>Fill in the details to register for admission.</p>
+        <p>Welcome to the Online Registration Portal</p>
     </header>
 
     <main>
+        <h2>Student Registration Form</h2>
+
         <form action="#" method="post">
 
             <fieldset>
@@ -24,22 +27,22 @@ checkboxes, dropdown lists, text areas, and buttons.//
 
                 <label>Full Name:</label>
                 <input type="text" name="name"
-                       placeholder="Enter your name" required>
+                    value="Khushi Mittal" required>
                 <br><br>
 
                 <label>Email:</label>
                 <input type="email" name="email"
-                       placeholder="Enter your email" required>
+                    placeholder="Enter your email" required>
                 <br><br>
 
                 <label>Password:</label>
                 <input type="password" name="password"
-                       placeholder="Enter password" required>
+                    placeholder="Enter password" required>
                 <br><br>
 
                 <label>Phone Number:</label>
                 <input type="tel" name="phone"
-                       placeholder="Enter phone number">
+                    placeholder="Enter phone number">
                 <br><br>
 
                 <label>Date of Birth:</label>
@@ -99,7 +102,7 @@ checkboxes, dropdown lists, text areas, and buttons.//
                 <input type="file" name="photo" accept="image/*">
                 <br><br>
 
-                <input type="checkbox" name="terms" required>
+                <input type="checkbox" name="terms">
                 I agree to the terms and conditions.
             </fieldset>
 
@@ -112,6 +115,7 @@ checkboxes, dropdown lists, text areas, and buttons.//
     </main>
 
     <footer>
+        <p>Created by Khushi Mittal</p>
         <p>&copy; 2026 College Student Registration Portal</p>
     </footer>
 

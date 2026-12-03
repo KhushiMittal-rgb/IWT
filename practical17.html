@@ -1,0 +1,216 @@
+//Develop a website by applying CSS transforms, transitions, and keyframe
+animations to images, buttons, cards, and other interface elements. //
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Animated College Website</title>
+
+    <style>
+
+        /* General Styling */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f0f4f8;
+        }
+
+        /* Header Animation */
+        header {
+            background-color: #173b70;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            animation: slideDown 1.5s ease;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-100%);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #222;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+            transition: color 0.4s;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        /* Main Container */
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+            padding: 30px;
+        }
+
+        /* Cards */
+        .card {
+            background-color: white;
+            width: 280px;
+            padding: 20px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px #ccc;
+            transition: transform 0.5s,
+                        box-shadow 0.5s;
+        }
+
+        /* Transform and Transition */
+        .card:hover {
+            transform: translateY(-10px) scale(1.03);
+            box-shadow: 0 10px 20px #999;
+        }
+
+        /* Image Animation */
+        .card img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+            transition: transform 0.5s;
+        }
+
+        .card img:hover {
+            transform: scale(1.1) rotate(2deg);
+        }
+
+        /* Button Animation */
+        button {
+            background-color: #173b70;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.4s,
+                        transform 0.4s;
+        }
+
+        button:hover {
+            background-color: orange;
+            transform: scale(1.1);
+        }
+
+        /* Keyframe Animation */
+        .welcome {
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Respect reduced motion preferences */
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation: none !important;
+                transition: none !important;
+                scroll-behavior: auto !important;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1 class="welcome">Welcome to ABC College</h1>
+        <p>Learning Today, Leading Tomorrow</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#activities">Activities</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <h2 style="text-align:center;" id="home">
+            Our College Facilities
+        </h2>
+
+        <section class="container" id="courses">
+
+            <!-- Card 1 -->
+            <article class="card">
+                <img src="library.jpg"
+                     alt="College library with books and study tables">
+                <h2>Library</h2>
+                <p>A peaceful environment for learning and reading.</p>
+                <button type="button">Explore</button>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="card">
+                <img src="computer.jpg"
+                     alt="Students working in a computer laboratory">
+                <h2>Computer Lab</h2>
+                <p>Modern computer facilities for students.</p>
+                <button type="button">Explore</button>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="card" id="activities">
+                <img src="sports.jpg"
+                     alt="Students participating in outdoor sports">
+                <h2>Sports</h2>
+                <p>Opportunities to develop physical fitness.</p>
+                <button type="button">Explore</button>
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>Designed by Khushi Mittal</p>
+        <p>© 2026 ABC College. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

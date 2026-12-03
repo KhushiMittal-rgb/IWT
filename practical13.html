@@ -1,0 +1,133 @@
+//Design a product/service card layout using margins, padding, borders,
+backgrounds, width, height, and the CSS box-sizing property. //
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Card Layout</title>
+
+    <style>
+        /* Basic Page Styling */
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #173b70;
+        }
+
+        /* Card Container */
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        /* Product Card */
+        .card {
+            width: 280px;
+            height: 390px;
+            background-color: white;
+            border: 2px solid #d0d7e2;
+            border-radius: 12px;
+            padding: 20px;
+            margin: 10px;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        /* Product Image */
+        .card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        /* Product Heading */
+        .card h2 {
+            color: #173b70;
+            margin: 15px 0 10px;
+        }
+
+        /* Description */
+        .card p {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+
+        /* Price */
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        /* Button */
+        .card button {
+            background-color: #173b70;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .card button:hover {
+            background-color: #2864aa;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1>Our Products & Services</h1>
+
+    <div class="container">
+
+        <!-- First Card -->
+        <div class="card">
+            <img src="laptop.jpg" alt="Laptop product">
+            <h2>Laptop</h2>
+            <p>High-performance laptop for students and professionals.</p>
+            <div class="price">₹45,000</div>
+            <button type="button">Buy Now</button>
+        </div>
+
+        <!-- Second Card -->
+        <div class="card">
+            <img src="headphones.jpg" alt="Wireless headphones">
+            <h2>Headphones</h2>
+            <p>Enjoy high-quality sound with comfortable headphones.</p>
+            <div class="price">₹2,000</div>
+            <button type="button">Buy Now</button>
+        </div>
+
+        <!-- Third Card -->
+        <div class="card">
+            <img src="webdesign.jpg" alt="Web design service">
+            <h2>Web Design</h2>
+            <p>Professional website design services for businesses.</p>
+            <div class="price">₹5,000</div>
+            <button type="button">Book Now</button>
+        </div>
+
+    </div>
+
+</body>
+</html>

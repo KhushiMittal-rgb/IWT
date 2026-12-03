@@ -1,0 +1,153 @@
+//A responsive college event webpage contains multiple images, CSS files, and
+media resources. Test the webpage on different browsers and screen sizes,
+identify compatibility issues, and optimize its images, CSS, and media resources to
+improve loading performance.//
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College Events - Khushi Mittal</title>
+
+    <!-- SEO and description -->
+    <meta name="description"
+          content="Explore upcoming college events, cultural programs and workshops.">
+
+    <!-- Preload important banner image -->
+    <link rel="preload"
+          as="image"
+          href="images/event-banner.webp">
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ABC College Events</h1>
+        <p>Celebrating Talent, Creativity and Learning</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#media">Media</a>
+    </nav>
+
+    <main>
+
+        <!-- Banner -->
+        <section id="home" class="banner">
+            <img src="images/event-banner.webp"
+                 alt="College annual festival celebration"
+                 fetchpriority="high"
+                 width="1200"
+                 height="450">
+
+            <div class="banner-text">
+                <h2>Annual College Fest 2026</h2>
+                <p>Join us for an exciting celebration!</p>
+            </div>
+        </section>
+
+        <!-- Events -->
+        <section id="events">
+            <h2>Upcoming Events</h2>
+
+            <div class="event-container">
+
+                <article class="event-card">
+                    <img src="images/cultural.webp"
+                         alt="Students performing cultural dance"
+                         loading="lazy"
+                         width="400"
+                         height="250">
+
+                    <h3>Cultural Festival</h3>
+                    <p>Enjoy music, dance and cultural performances.</p>
+                    <a href="#media" class="button">Explore</a>
+                </article>
+
+                <article class="event-card">
+                    <img src="images/workshop.webp"
+                         alt="Students attending a technology workshop"
+                         loading="lazy"
+                         width="400"
+                         height="250">
+
+                    <h3>Technical Workshop</h3>
+                    <p>Learn new technologies and practical skills.</p>
+                    <a href="#media" class="button">Explore</a>
+                </article>
+
+                <article class="event-card">
+                    <img src="images/sports.webp"
+                         alt="Students participating in sports"
+                         loading="lazy"
+                         width="400"
+                         height="250">
+
+                    <h3>Sports Meet</h3>
+                    <p>Participate in exciting sports competitions.</p>
+                    <a href="#media" class="button">Explore</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery">
+            <h2>Event Gallery</h2>
+
+            <div class="gallery">
+                <img src="images/gallery1.webp"
+                     alt="College students celebrating"
+                     loading="lazy"
+                     width="400"
+                     height="250">
+
+                <img src="images/gallery2.webp"
+                     alt="College stage performance"
+                     loading="lazy"
+                     width="400"
+                     height="250">
+
+                <img src="images/gallery3.webp"
+                     alt="College event decorations"
+                     loading="lazy"
+                     width="400"
+                     height="250">
+            </div>
+        </section>
+
+        <!-- Video -->
+        <section id="media">
+            <h2>Event Highlights</h2>
+
+            <video controls preload="none"
+                   poster="images/video-poster.webp"
+                   width="640"
+                   height="360">
+
+                <source src="media/event-highlights.mp4"
+                        type="video/mp4">
+
+                Your browser does not support HTML5 video.
+            </video>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ABC College | Created by Khushi Mittal</p>
+    </footer>
+
+</body>
+</html>

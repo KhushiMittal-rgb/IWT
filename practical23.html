@@ -1,0 +1,345 @@
+Perform maintenance of the deployed website by updating webpage content,
+checking and correcting broken links, validating HTML and CSS, and verifying
+accessibility and responsive behavior across different screen sizes.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="ABC College - Courses, events and student information.">
+
+    <title>ABC College - Official Website</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ABC College</h1>
+        <p>Education for a Better Future</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="hero">
+            <h2>Welcome to ABC College</h2>
+            <p>Learn, Grow and Achieve Your Dreams.</p>
+            <a href="#courses" class="btn">Explore Courses</a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="container">
+            <h2>About Our College</h2>
+            <p>
+                ABC College provides quality education, modern facilities
+                and practical learning opportunities. We encourage students
+                to develop their skills and achieve academic excellence.
+            </p>
+        </section>
+
+        <!-- Courses Section -->
+        <section id="courses" class="container">
+            <h2>Our Courses</h2>
+
+            <div class="cards">
+
+                <article class="card">
+                    <h3>Computer Science</h3>
+                    <p>Learn programming and web development.</p>
+                    <a href="#contact">Know More</a>
+                </article>
+
+                <article class="card">
+                    <h3>Business Studies</h3>
+                    <p>Develop business and management skills.</p>
+                    <a href="#contact">Know More</a>
+                </article>
+
+                <article class="card">
+                    <h3>Mathematics</h3>
+                    <p>Improve logical and analytical thinking.</p>
+                    <a href="#contact">Know More</a>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section id="events" class="container">
+            <h2>Latest College Events</h2>
+
+            <article class="event">
+                <h3>Annual Cultural Fest</h3>
+                <p>Date: 15 December 2026</p>
+                <p>Join us for music, dance and cultural activities.</p>
+            </article>
+
+            <article class="event">
+                <h3>Technical Workshop</h3>
+                <p>Date: 20 December 2026</p>
+                <p>Learn about modern technology and programming.</p>
+            </article>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="container">
+            <h2>Contact Us</h2>
+
+            <form onsubmit="event.preventDefault(); alert('Message submitted successfully!');">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email"
+                       placeholder="Enter your email" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" rows="4"
+                          placeholder="Write your message"
+                          required></textarea>
+
+                <button type="submit">Submit</button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ABC College | Maintained by Khushi Mittal</p>
+        <a href="#home">Back to Top</a>
+    </footer>
+
+</body>
+</html>
+
+
+
+
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* General styling */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f9;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #164b8b;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+/* Navigation */
+nav {
+    background-color: #222;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 12px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    background-color: #164b8b;
+    border-radius: 5px;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid #ffbf47;
+    outline-offset: 3px;
+}
+
+/* Hero */
+.hero {
+    background-color: #dceaff;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.hero h2 {
+    color: #164b8b;
+    margin-bottom: 10px;
+}
+
+/* Button */
+.btn {
+    display: inline-block;
+    background-color: #164b8b;
+    color: white;
+    padding: 10px 20px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Sections */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+h2 {
+    color: #164b8b;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Course cards */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    flex: 1 1 220px;
+    background-color: #eaf1fa;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+}
+
+.card h3 {
+    color: #164b8b;
+}
+
+.card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #164b8b;
+}
+
+/* Events */
+.event {
+    padding: 15px;
+    margin: 12px 0;
+    background-color: #eaf1fa;
+    border-left: 4px solid #164b8b;
+}
+
+/* Contact form */
+form {
+    max-width: 500px;
+    margin: auto;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 5px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font: inherit;
+}
+
+button {
+    background-color: #164b8b;
+    color: white;
+    padding: 12px 25px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0b315e;
+}
+
+/* Footer */
+footer {
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    color: white;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+    .container {
+        width: 94%;
+    }
+
+    .cards {
+        gap: 12px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero {
+        padding: 35px 15px;
+    }
+
+    .container {
+        width: 95%;
+        padding: 18px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+
+    header h1 {
+        font-size: 25px;
+    }
+}

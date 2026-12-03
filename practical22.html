@@ -1,0 +1,127 @@
+//Deploy a tested and optimized static website on GitHub Pages. Create and
+configure the repository, upload the required website files. //
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ABC College Website</title>
+
+    <meta name="description"
+          content="Official website of ABC College. Explore courses, events and facilities.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ABC College</h1>
+        <p>Education for a Better Future</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#events">Events</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Home -->
+    <section id="home" class="hero">
+        <h2>Welcome to ABC College</h2>
+        <p>Learn, Grow and Achieve Your Dreams</p>
+        <a href="#courses" class="btn">Explore Courses</a>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="container">
+        <h2>About Our College</h2>
+        <p>
+            ABC College provides quality education, modern facilities,
+            experienced faculty and practical learning opportunities.
+            We encourage students to develop their skills and knowledge.
+        </p>
+    </section>
+
+    <!-- Courses -->
+    <section id="courses" class="container">
+        <h2>Our Courses</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Computer Science</h3>
+                <p>Learn programming, web development and technology.</p>
+            </div>
+
+            <div class="card">
+                <h3>Business Studies</h3>
+                <p>Develop management and business skills.</p>
+            </div>
+
+            <div class="card">
+                <h3>Mathematics</h3>
+                <p>Improve analytical and problem-solving skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events -->
+    <section id="events" class="container">
+        <h2>College Events</h2>
+
+        <div class="cards">
+            <div class="card">
+                <h3>Annual Fest</h3>
+                <p>Enjoy cultural performances and celebrations.</p>
+            </div>
+
+            <div class="card">
+                <h3>Sports Day</h3>
+                <p>Participate in exciting sports competitions.</p>
+            </div>
+
+            <div class="card">
+                <h3>Technical Workshop</h3>
+                <p>Learn new technologies and practical skills.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container">
+        <h2>Contact Us</h2>
+
+        <form onsubmit="event.preventDefault(); alert('Thank you! Your message has been received.');">
+
+            <label for="name">Your Name</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <label for="message">Message</label>
+            <textarea id="message" rows="4"
+                      placeholder="Write your message" required></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ABC College | Created by Khushi Mittal</p>
+    </footer>
+
+</body>
+</html>
+
+
+

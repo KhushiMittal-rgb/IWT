@@ -1,0 +1,40 @@
+//Explain Client–Server Architecture and observe HTTP Requests and Responses
+using Browser Developer Tools. //
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Client Server Architecture</title>
+</head>
+<body>
+
+    <h1>Client-Server Architecture</h1>
+    <p>Click the button to send an HTTP request.</p>
+
+    <button onclick="sendRequest()">Send HTTP Request</button>
+
+    <h3>Server Response:</h3>
+    <p id="result">Waiting for response...</p>
+
+    <script>
+        function sendRequest() {
+            fetch("https://jsonplaceholder.typicode.com/posts/1")
+            .then(response => {
+                return response.json();
+            })
+            .then(data => {
+                document.getElementById("result").innerHTML =
+                    "User ID: " + data.userId + "<br>" +
+                    "Title: " + data.title + "<br>" +
+                    "Body: " + data.body;
+            })
+            .catch(error => {
+                document.getElementById("result").innerHTML =
+                    "Error: " + error;
+            });
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,164 @@
+//Develop any webpage with pseudo-classes and pseudo-elements. Use
+pseudo-elements ::before and ::after to insert decorative or functional content
+without modifying HTML.//
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>College Event Webpage</title>
+
+    <style>
+
+        /* General Styling */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Header */
+        header {
+            background-color: #173b70;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #222;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 12px;
+        }
+
+        /* Pseudo-class */
+        nav a:hover {
+            color: yellow;
+            background-color: #444;
+        }
+
+        /* Event Container */
+        .container {
+            width: 80%;
+            margin: 30px auto;
+            background-color: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        /* ::before Pseudo-element */
+        h2::before {
+            content: "★ ";
+            color: orange;
+            font-size: 25px;
+        }
+
+        /* ::after Pseudo-element */
+        h2::after {
+            content: " ✨";
+            color: green;
+            font-size: 20px;
+        }
+
+        /* Decorative Line using ::after */
+        .event-title::after {
+            content: "";
+            display: block;
+            width: 100px;
+            height: 4px;
+            background-color: orange;
+            margin: 10px auto;
+        }
+
+        /* Paragraph Styling */
+        p {
+            color: #444;
+            font-size: 17px;
+            line-height: 1.6;
+        }
+
+        /* Button */
+        button {
+            background-color: #173b70;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #e67e22;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>ABC College Events</h1>
+        <p>Celebrate Learning and Creativity</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#events">Events</a>
+        <a href="#register">Register</a>
+    </nav>
+
+    <main>
+
+        <section class="container" id="home">
+            <h2 class="event-title">Welcome to College Events</h2>
+
+            <p>
+                Our college organizes different events,
+                competitions and cultural activities
+                to encourage student participation.
+            </p>
+        </section>
+
+        <section class="container" id="events">
+            <h2>Upcoming Events</h2>
+
+            <p>Annual Cultural Fest - 15 December</p>
+            <p>Technical Competition - 18 December</p>
+            <p>Sports Day - 22 December</p>
+        </section>
+
+        <section class="container" id="register">
+            <h2>Register for Events</h2>
+
+            <p>Join our exciting college activities.</p>
+
+            <button type="button">Register Now</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 ABC College. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
+

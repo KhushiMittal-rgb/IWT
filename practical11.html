@@ -1,0 +1,83 @@
+//Create a webpage and style it using inline, internal, and external CSS,
+demonstrating selectors, colors, units, typography, and basic text styling. //
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Styling Demonstration</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Internal CSS -->
+    <style>
+        body {
+            background-color: #f0f4ff;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        h1 {
+            color: darkblue;
+            text-align: center;
+            font-size: 32px;
+        }
+
+        .content {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        #heading {
+            color: purple;
+            text-decoration: underline;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Welcome to ABC College</h1>
+
+    <div class="content">
+
+        <h2 id="heading">About Our College</h2>
+
+        <p>
+            ABC College provides quality education and
+            helps students develop knowledge and skills.
+        </p>
+
+        <!-- Inline CSS -->
+        <p style="color: red; font-weight: bold;
+                  font-size: 20px;">
+            Learning Today, Leading Tomorrow!
+        </p>
+
+        <h2>Our Courses</h2>
+
+        <ul>
+            <li>Computer Science</li>
+            <li>Information Technology</li>
+            <li>Business Administration</li>
+        </ul>
+
+        <button>Learn More</button>
+
+    </div>
+
+    <footer>
+        <p>Designed by Khushi Mittal</p>
+    </footer>
+
+</body>
+</html>

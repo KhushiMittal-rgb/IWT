@@ -1,194 +1,158 @@
 //Develop a course information webpage using ordered and unordered lists, nested
 lists, tables, hyperlinks, and navigation links. //
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Course Information</title>
-
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f2f6fc;
-            margin: 0;
-        }
-
-        header {
-            background-color: #173b65;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-
-        nav {
-            background-color: #285786;
-            padding: 15px;
-            text-align: center;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 15px;
-        }
-
-        section {
-            background: white;
-            margin: 20px;
-            padding: 20px;
-            border-radius: 8px;
-        }
-
-        table {
-            width: 100%;
-            border-collapse: collapse;
-        }
-
-        th, td {
-            border: 1px solid black;
-            padding: 12px;
-            text-align: center;
-        }
-
-        th {
-            background-color: #285786;
-            color: white;
-        }
-
-        footer {
-            background-color: #173b65;
-            color: white;
-            text-align: center;
-            padding: 15px;
-        }
-    </style>
 </head>
-
 <body>
 
     <header>
-        <h1>Course Information Portal</h1>
-        <p>Explore Our Courses and Subjects</p>
+        <h1>College Course Information Portal</h1>
+        <p>Explore Courses and Academic Programs</p>
     </header>
 
-    <!-- Navigation Links -->
     <nav>
-        <a href="#home">Home</a>
-        <a href="#courses">Courses</a>
-        <a href="#subjects">Subjects</a>
-        <a href="#fees">Fees</a>
+        <a href="#home">Home</a> |
+        <a href="#courses">Courses</a> |
+        <a href="#subjects">Subjects</a> |
+        <a href="#fees">Fee Structure</a> |
         <a href="#contact">Contact</a>
     </nav>
 
-    <!-- Home Section -->
+    <hr>
+
     <section id="home">
-        <h2>Welcome</h2>
+        <h2>Welcome to Our College</h2>
         <p>
-            Welcome to our Course Information Portal.
-            Here you can explore different courses,
-            subjects, duration and fee details.
+            Our college offers various undergraduate courses
+            to help students build their careers and develop
+            professional skills.
         </p>
     </section>
 
-    <!-- Ordered List -->
-    <section id="courses">
-        <h2>Popular Courses (Ordered List)</h2>
+    <hr>
 
-        <ol>
+    <section id="courses">
+        <h2>Available Courses</h2>
+
+        <h3>Unordered List of Courses</h3>
+        <ul>
             <li>Bachelor of Computer Applications (BCA)</li>
             <li>Bachelor of Technology (B.Tech)</li>
-            <li>Master of Computer Applications (MCA)</li>
-            <li>Diploma in Computer Science</li>
+            <li>Bachelor of Business Administration (BBA)</li>
+            <li>Bachelor of Science (B.Sc)</li>
+        </ul>
+
+        <h3>Ordered List of Admission Steps</h3>
+        <ol>
+            <li>Visit the college website.</li>
+            <li>Select your desired course.</li>
+            <li>Fill out the registration form.</li>
+            <li>Upload the required documents.</li>
+            <li>Pay the admission fee.</li>
         </ol>
     </section>
 
-    <!-- Unordered and Nested List -->
-    <section id="subjects">
-        <h2>Subjects and Topics (Nested List)</h2>
+    <hr>
 
+    <section id="subjects">
+        <h2>Course Subjects</h2>
+
+        <h3>Nested List of BCA Subjects</h3>
         <ul>
-            <li>Computer Science
+            <li>Semester 1
                 <ul>
+                    <li>Computer Fundamentals</li>
                     <li>Programming in C</li>
+                    <li>Mathematics</li>
+                    <li>Web Designing</li>
+                </ul>
+            </li>
+
+            <li>Semester 2
+                <ul>
                     <li>Data Structures</li>
                     <li>Database Management</li>
-                </ul>
-            </li>
-
-            <li>Web Development
-                <ul>
-                    <li>HTML</li>
-                    <li>CSS</li>
-                    <li>JavaScript</li>
-                </ul>
-            </li>
-
-            <li>Mathematics
-                <ul>
-                    <li>Algebra</li>
-                    <li>Statistics</li>
+                    <li>Operating Systems</li>
+                    <li>HTML and CSS</li>
                 </ul>
             </li>
         </ul>
     </section>
 
-    <!-- Course Table -->
-    <section id="fees">
-        <h2>Course Details Table</h2>
+    <hr>
 
-        <table>
+    <section id="fees">
+        <h2>Course Information Table</h2>
+
+        <table border="1" cellpadding="10">
             <tr>
-                <th>Course</th>
+                <th>Course Name</th>
                 <th>Duration</th>
-                <th>Fees</th>
+                <th>Eligibility</th>
+                <th>Fees (Per Year)</th>
             </tr>
 
             <tr>
                 <td>BCA</td>
                 <td>3 Years</td>
-                <td>₹60,000</td>
+                <td>12th Pass</td>
+                <td>Rs. 60,000</td>
             </tr>
 
             <tr>
                 <td>B.Tech</td>
                 <td>4 Years</td>
-                <td>₹1,20,000</td>
+                <td>12th with PCM</td>
+                <td>Rs. 1,20,000</td>
             </tr>
 
             <tr>
-                <td>MCA</td>
-                <td>2 Years</td>
-                <td>₹80,000</td>
+                <td>BBA</td>
+                <td>3 Years</td>
+                <td>12th Pass</td>
+                <td>Rs. 55,000</td>
+            </tr>
+
+            <tr>
+                <td>B.Sc</td>
+                <td>3 Years</td>
+                <td>12th Pass</td>
+                <td>Rs. 50,000</td>
             </tr>
         </table>
     </section>
 
-    <!-- Hyperlinks -->
-    <section>
+    <hr>
+
+    <section id="contact">
         <h2>Useful Links</h2>
 
         <p>
-            Learn HTML from
-            <a href="https://www.w3schools.com/html/">
-                W3Schools
+            Visit the
+            <a href="https://www.ugc.gov.in/" target="_blank">
+                UGC Official Website
             </a>
+            for higher education information.
         </p>
 
         <p>
-            Learn programming from
-            <a href="https://www.geeksforgeeks.org/">
-                GeeksforGeeks
+            <a href="mailto:info@college.edu">
+                Contact College Administration
             </a>
         </p>
     </section>
 
-    <!-- Footer -->
-    <footer id="contact">
-        <h3>Contact Us</h3>
-        <p>Email: info@example.com</p>
-        <p>&copy; 2026 Course Information Portal</p>
+    <hr>
+
+    <footer>
+        <p>Created by Khushi Mittal</p>
+        <p>&copy; 2026 College Course Information Portal</p>
     </footer>
 
 </body>

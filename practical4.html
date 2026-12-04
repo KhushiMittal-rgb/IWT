@@ -1,13 +1,18 @@
-//Develop a course information webpage using ordered and unordered lists, nested
-lists, tables, hyperlinks, and navigation links. //
+<!--Develop a course information webpage using ordered and unordered lists, nested
+lists, tables, hyperlinks, and navigation links. -->
 
 
 <!DOCTYPE html>
+<!-- Aim: Develop a course information webpage using ordered and unordered lists, nested lists, tables, hyperlinks, and navigation links. -->
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Course Information</title>
+    <style>
+        .fees-table { border-collapse: collapse; }
+        .fees-table th, .fees-table td { border: 1px solid #000; padding: 10px; }
+    </style>
 </head>
 <body>
 
@@ -90,7 +95,7 @@ lists, tables, hyperlinks, and navigation links. //
     <section id="fees">
         <h2>Course Information Table</h2>
 
-        <table border="1" cellpadding="10">
+        <table class="fees-table">
             <tr>
                 <th>Course Name</th>
                 <th>Duration</th>
